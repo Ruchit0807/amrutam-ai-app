@@ -1,0 +1,112 @@
+﻿# ----- General -----
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# ----- Node / Next.js (amrutam-ai) -----
+node_modules/
+.amplify/
+.next/
+.next/cache/
+.next/static/
+.out/
+.vercel/
+.next/trace
+.next/trace*
+.next/server/**
+.next/BUILD_ID
+.next/standalone/
+.next/analyze/
+coverage/
+.next/types/
+
+yarn-error.log
+npm-debug.log*
+.pnpm-store/
+
+# Env files
+.env
+.env.*
+!.env.example*
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.pytype/
+.ipynb_checkpoints/
+.venv/
+venv/
+ENV/
+.envrc
+
+# Build/Dist
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ----- Project-specific large/binary artifacts -----
+# Model weights and large binaries (use Git LFS or external storage)
+*.pth
+*.pt
+*.onnx
+*.h5
+*.tflite
+
+# Media caches
+.cache/
+
+# OS/Tooling
+*.orig
+*.rej
+
+# Python
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+
+# Node
+amrutam-ai/node_modules/
+amrutam-ai/.next/
+amrutam-ai/.env*
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model and data caches
+*.pt
+*.pth
+*.onnx
+/data/
+/models/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
